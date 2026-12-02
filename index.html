@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Sofa Carpet Cleaner | Sofa, Carpet &amp; Mattress Cleaning in Pakistan</title>
+<meta name="description" content="Professional sofa, carpet, mattress, chair, car seat and curtain cleaning in Rawalpindi, Islamabad, Lahore and Karachi. Book on WhatsApp.">
+<meta name="theme-color" content="#0b4fa8">
+<style>
+:root{--navy:#073a7a;--blue:#0b5ed7;--sky:#e8f1fd;--ice:#f5f9ff;--ink:#14213d;--muted:#51607a;--line:#d6e3f7;--white:#fff;--wa:#1faa59}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:16px}
+img,svg{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+.wrap{width:min(1080px,100% - 32px);margin-inline:auto}
+section{padding:52px 0}
+h1,h2,h3{line-height:1.2;color:var(--navy)}
+h2{font-size:clamp(1.55rem,5vw,2.1rem);margin-bottom:8px}
+.lead{color:var(--muted);max-width:60ch;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-light{background:#fff;color:var(--navy)}
+.btn-ghost{border-color:#fff;color:#fff}
+.btn-blue{background:var(--blue);color:#fff}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;color:var(--navy);line-height:1.1;font-size:1.02rem}
+.mgr{display:block;font-size:.68rem;font-weight:600;color:var(--muted);margin-top:2px}
+.logo i{width:36px;height:36px;border-radius:10px;background:var(--blue);display:grid;place-items:center;color:#fff;font-style:normal;font-size:1.2rem}
+nav{display:none;gap:22px;font-weight:600}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--blue)}
+.bar .btn{min-height:40px;padding:8px 16px;font-size:.92rem}
+@media(min-width:800px){nav{display:flex}}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--navy),var(--blue));color:#fff;padding:48px 0 56px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-90px;bottom:-110px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.08)}
+.hero h1{color:#fff;font-size:clamp(2rem,8vw,3.3rem);max-width:15ch;margin-bottom:14px}
+.hero p{max-width:46ch;opacity:.95;margin-bottom:26px;font-size:1.08rem}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:26px;font-size:.93rem;list-style:none}
+.ticks li:before{content:"✓ ";font-weight:800}
+
+/* services */
+.grid{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:800px){.grid{grid-template-columns:repeat(4,1fr)}}
+.svc{background:var(--ice);border:1px solid var(--line);border-radius:16px;padding:18px 14px;text-decoration:none;display:flex;flex-direction:column;gap:8px}
+.svc b{color:var(--navy);font-size:1rem;line-height:1.25}
+.svc span{font-size:.85rem;color:var(--muted);line-height:1.4}
+.svc em{font-style:normal;font-size:1.7rem}
+.svc:active,.svc:hover{background:var(--sky)}
+
+/* before-after */
+.ba-sec{background:var(--ice)}
+.pairs{display:grid;gap:22px}
+@media(min-width:800px){.pairs{grid-template-columns:repeat(3,1fr)}}
+.ba{position:relative;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:#ccc;touch-action:pan-y;user-select:none}
+.ba .layer{position:absolute;inset:0;background-size:cover;background-position:center}
+.ba .after{background-image:var(--a),linear-gradient(135deg,#bfe0ff,#f4faff)}
+.ba .before{background-image:var(--b),linear-gradient(135deg,#8a7358,#b89f80);clip-path:inset(0 50% 0 0)}
+.tag{position:absolute;top:10px;padding:4px 12px;border-radius:999px;font-size:.78rem;font-weight:700;background:rgba(7,58,122,.88);color:#fff}
+.tag.l{left:10px}.tag.r{right:10px}
+.knob{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;pointer-events:none;box-shadow:0 0 6px rgba(0,0,0,.3)}
+.knob:after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;font-weight:800;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cap{margin-top:8px;font-weight:600;color:var(--navy)}
+.note{margin-top:20px;font-size:.88rem;color:var(--muted)}
+
+/* why + areas */
+.why{display:grid;gap:14px}
+@media(min-width:800px){.why{grid-template-columns:repeat(3,1fr)}}
+.why div{border-left:4px solid var(--blue);padding:4px 0 4px 14px}
+.why b{display:block;color:var(--navy)}
+.why span{color:var(--muted);font-size:.95rem}
+.areas{display:flex;flex-wrap:wrap;gap:10px}
+.areas a{background:var(--sky);color:var(--navy);padding:10px 20px;border-radius:999px;font-weight:700;text-decoration:none}
+.areas a:hover{background:var(--blue);color:#fff}
+
+/* reviews */
+.rev-sec{background:var(--ice)}
+.reviews{display:grid;gap:14px}
+@media(min-width:800px){.reviews{grid-template-columns:repeat(3,1fr)}}
+.rev{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.stars{color:#f5a300;letter-spacing:2px}
+.rev p{margin:8px 0 10px}
+.rev small{color:var(--muted)}
+
+/* booking + contact */
+.book{background:linear-gradient(160deg,var(--navy),var(--blue));color:#fff}
+.book h2{color:#fff}
+.book .lead{color:#dce9ff}
+.two{display:grid;gap:28px}
+@media(min-width:800px){.two{grid-template-columns:1fr 1fr}}
+form{background:#fff;color:var(--ink);border-radius:18px;padding:20px;display:grid;gap:12px}
+label{font-weight:600;font-size:.92rem;color:var(--navy);display:grid;gap:4px}
+input[type=text],input[type=tel],select,textarea{font:inherit;width:100%;min-height:48px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff}
+.contact{display:grid;gap:12px;align-content:start;list-style:none}
+.contact a{text-decoration:none}
+.contact li{background:rgba(255,255,255,.12);border-radius:14px;padding:14px 16px}
+.contact b{display:block;font-size:.85rem;opacity:.85;font-weight:600}
+footer{background:#052a59;color:#bcd3f5;text-align:center;padding:24px 16px 96px;font-size:.9rem}
+
+/* floating whatsapp */
+.float{position:fixed;right:14px;bottom:14px;z-index:30;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+@media(prefers-reduced-motion:no-preference){.float{animation:pulse 2.6s 2}}
+@keyframes pulse{50%{transform:scale(1.06)}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top"><i>✦</i><span>Smart Sofa<br>Carpet Cleaner<small class="mgr">Managed by Muhammad Zubair</small></span></a>
+    <nav>
+      <a href="#services">Services</a><a href="#results">Results</a><a href="#areas">Areas</a><a href="#reviews">Reviews</a><a href="#book">Book</a>
+    </nav>
+    <a class="btn btn-wa wa" href="#">WhatsApp</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <h1>Fresh, spotless sofas and carpets at your door.</h1>
+    <p>Deep cleaning for your home, car and office in Rawalpindi, Islamabad, Lahore and Karachi. Message us on WhatsApp for a quick quote.</p>
+    <div class="row">
+      <a class="btn btn-wa wa" href="#">Book on WhatsApp</a>
+      <a class="btn btn-ghost" href="tel:+923158989329">Call now</a>
+    </div>
+    <ul class="ticks"><li>Trained cleaners</li><li>Safe, fabric-friendly products</li><li>Same-day slots</li></ul>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Our services</h2>
+    <p class="lead">Tap a service to ask for a price on WhatsApp.</p>
+    <div class="grid">
+      <a class="svc wa" data-s="Sofa Cleaning" href="#"><em>🛋️</em><b>Sofa Cleaning</b><span>Fabric, leather and L-shaped sofas</span></a>
+      <a class="svc wa" data-s="Carpet Cleaning" href="#"><em>🧼</em><b>Carpet Cleaning</b><span>Deep wash for rugs and wall-to-wall carpets</span></a>
+      <a class="svc wa" data-s="Mattress Cleaning" href="#"><em>🛏️</em><b>Mattress Cleaning</b><span>Removes dust, stains and odour</span></a>
+      <a class="svc wa" data-s="Dining Chair Cleaning" href="#"><em>🪑</em><b>Dining Chair Cleaning</b><span>Food stains and spills lifted out</span></a>
+      <a class="svc wa" data-s="Office Chair Cleaning" href="#"><em>💺</em><b>Office Chair Cleaning</b><span>Fresh seats for your whole team</span></a>
+      <a class="svc wa" data-s="Car Seat Cleaning" href="#"><em>🚗</em><b>Car Seat Cleaning</b><span>Seats, mats and interior fabric</span></a>
+      <a class="svc wa" data-s="Curtain Cleaning" href="#"><em>🪟</em><b>Curtain Cleaning</b><span>Dust and smoke smell removed</span></a>
+      <a class="svc wa" data-s="Bulk Commercial Cleaning" href="#"><em>🏢</em><b>Bulk Commercial Cleaning</b><span>Offices, hotels, schools and showrooms</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="results" class="ba-sec">
+  <div class="wrap">
+    <h2>Before and after</h2>
+    <p class="lead">Drag the slider left and right to see the difference.</p>
+    <div class="pairs">
+      <div>
+        <div class="ba" style="--b:url(images/sofa-before.jpg);--a:url(images/sofa-after.jpg)">
+          <div class="layer after"></div><div class="layer before"></div>
+          <span class="tag l">Before</span><span class="tag r">After</span><div class="knob"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Compare sofa before and after">
+        </div><div class="cap">Sofa cleaning</div>
+      </div>
+      <div>
+        <div class="ba" style="--b:url(images/carpet-before.jpg);--a:url(images/carpet-after.jpg)">
+          <div class="layer after"></div><div class="layer before"></div>
+          <span class="tag l">Before</span><span class="tag r">After</span><div class="knob"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Compare carpet before and after">
+        </div><div class="cap">Carpet cleaning</div>
+      </div>
+      <div>
+        <div class="ba" style="--b:url(images/mattress-before.jpg);--a:url(images/mattress-after.jpg)">
+          <div class="layer after"></div><div class="layer before"></div>
+          <span class="tag l">Before</span><span class="tag r">After</span><div class="knob"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Compare mattress before and after">
+        </div><div class="cap">Mattress cleaning</div>
+      </div>
+    </div>
+    <p class="note">Your own job photos go in the <b>images</b> folder (see the setup notes). Until then, colour placeholders show.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Why customers choose us</h2>
+    <p class="lead">Simple, honest service from booking to the final check.</p>
+    <div class="why">
+      <div><b>Clear price before we start</b><span>Send a photo on WhatsApp and get a quote.</span></div>
+      <div><b>Safe for your fabrics</b><span>We pick the right method for each material.</span></div>
+      <div><b>On time, at your home</b><span>Our team comes with the machines and supplies.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="areas" class="rev-sec">
+  <div class="wrap">
+    <h2>Where we work</h2>
+    <p class="lead">Tap your city to book.</p>
+    <div class="areas">
+      <a class="wa" data-c="Rawalpindi" href="#">Rawalpindi</a>
+      <a class="wa" data-c="Islamabad" href="#">Islamabad</a>
+      <a class="wa" data-c="Lahore" href="#">Lahore</a>
+      <a class="wa" data-c="Karachi" href="#">Karachi</a>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2>What customers say</h2>
+    <p class="lead">Sample reviews. Replace them with real ones from your clients.</p>
+    <div class="reviews">
+      <div class="rev"><div class="stars">★★★★★</div><p>My sofa looked new again. The team was polite and finished in two hours.</p><small>Ayesha K., Islamabad</small></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>They cleaned all our office chairs in one visit. Fair price and good work.</p><small>Usman R., Lahore</small></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>The carpet stain from last year is gone. I will book again before Eid.</p><small>Sana M., Karachi</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="wrap two">
+    <div>
+      <h2>Book your cleaning</h2>
+      <p class="lead">Fill in the form. It opens WhatsApp with your details ready to send.</p>
+      <ul class="contact">
+        <li><b>Managed by</b>Muhammad Zubair</li>
+        <li><b>WhatsApp and phone</b><a href="tel:+923158989329">0315 8989329</a></li>
+        <li><b>Email</b><a href="mailto:info@smartsofacarpetcleaner.pk">info@smartsofacarpetcleaner.pk</a></li>
+        <li><b>Working hours</b>Every day, 9:00 am to 8:00 pm</li>
+        <li><b>Cities</b>Rawalpindi, Islamabad, Lahore, Karachi</li>
+      </ul>
+    </div>
+    <form id="f">
+      <label>Your name<input type="text" id="n" required autocomplete="name"></label>
+      <label>City
+        <select id="c"><option>Rawalpindi</option><option>Islamabad</option><option>Lahore</option><option>Karachi</option></select>
+      </label>
+      <label>Service
+        <select id="s"><option>Sofa Cleaning</option><option>Carpet Cleaning</option><option>Mattress Cleaning</option><option>Dining Chair Cleaning</option><option>Office Chair Cleaning</option><option>Car Seat Cleaning</option><option>Curtain Cleaning</option><option>Bulk Commercial Cleaning</option></select>
+      </label>
+      <label>Address or area (optional)<input type="text" id="a" autocomplete="street-address"></label>
+      <button class="btn btn-wa" type="submit">Send booking on WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="y"></span> Smart Sofa Carpet Cleaner. Managed by Muhammad Zubair. Cleaning services in Pakistan.</footer>
+
+<a class="btn btn-wa float wa" href="#" aria-label="Chat on WhatsApp">💬 WhatsApp</a>
+
+<script>
+// Change this one number: country code 92, no plus, no zero, no spaces.
+var NUMBER="923158989329";
+function link(msg){return "https://wa.me/"+NUMBER+"?text="+encodeURIComponent(msg)}
+document.querySelectorAll("a.wa").forEach(function(a){
+  var s=a.dataset.s,c=a.dataset.c,m="Assalam o Alaikum, I would like to book a cleaning service.";
+  if(s)m="Assalam o Alaikum, I would like a quote for "+s+".";
+  if(c)m="Assalam o Alaikum, I would like to book a cleaning in "+c+".";
+  a.href=link(m);a.target="_blank";a.rel="noopener";
+});
+document.getElementById("f").addEventListener("submit",function(e){
+  e.preventDefault();
+  var g=function(i){return document.getElementById(i).value.trim()};
+  var m="Assalam o Alaikum, I would like to book.\nName: "+g("n")+"\nCity: "+g("c")+"\nService: "+g("s");
+  if(g("a"))m+="\nAddress: "+g("a");
+  window.open(link(m),"_blank");
+});
+document.querySelectorAll(".ba").forEach(function(b){
+  var r=b.querySelector("input"),before=b.querySelector(".before"),k=b.querySelector(".knob");
+  function set(){before.style.clipPath="inset(0 "+(100-r.value)+"% 0 0)";k.style.left=r.value+"%"}
+  r.addEventListener("input",set);set();
+});
+document.getElementById("y").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
